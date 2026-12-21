@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://dmnkdiehl-lang.github.io/gta6-kompass/sitemap.xml
